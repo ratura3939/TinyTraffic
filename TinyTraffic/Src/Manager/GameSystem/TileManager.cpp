@@ -101,9 +101,10 @@ void TileManager::ChangeTileToRoadFromClick(const VECTOR& _worldPos)
 
 			//繋がった情報の更新
 			navigation.SetConnectionInfo(true, prevRequestIdxX, prevRequestIdxY, cursorTileIdxX_, cursorTileIdxY_);
-
-			//更新が終わったからprevの位置更新をしなければならない。改良しろ！！！
 		}
+
+		//リクエストおよびその後の処理が完了したため、前回リクエスト位置を更新する
+		navigation.UpdatePrevRequestChangeIdx(cursorTileIdxX_, cursorTileIdxY_);
 	}
 }
 
@@ -118,6 +119,10 @@ void TileManager::ChangeTileToFreeFromClick(const VECTOR& _worldPos)
 		SetTileState(cursorTileIdxX_, cursorTileIdxY_, TILE_TYPE::FREE);
 		navigation.RemoveConnectionInfo(cursorTileIdxX_, cursorTileIdxY_);
 	}
+
+
+	//前回リクエスト位置を更新する
+	navigation.UpdatePrevRequestChangeIdx(cursorTileIdxX_, cursorTileIdxY_);
 }
 
 void TileManager::SetTileState(const int _x, const int _y, const TILE_TYPE _state)

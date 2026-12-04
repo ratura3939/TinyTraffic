@@ -139,6 +139,9 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Src\Object\Map\Building\BuildObject\Car.cpp" />
+    <ClCompile Include="Src\Object\Map\Building\BuildObject\Home.cpp" />
+    <ClCompile Include="Src\Object\Map\Building\BuildingManager.cpp" />
     <ClCompile Include="Src\Object\Player\PlayerAction.cpp" />
     <ClCompile Include="Src\Manager\GameSystem\Navigation\NavigationSystem.cpp" />
     <ClCompile Include="Src\Object\Map\Map.cpp" />
@@ -176,8 +179,12 @@
     <ClCompile Include="Src\Object\Map\Tile\Tile.cpp" />
     <ClCompile Include="Src\Object\Map\Tile\TileState.cpp" />
     <ClCompile Include="Src\Manager\GameSystem\TileManager.cpp" />
+    <ClCompile Include="Src\Object\Map\Building\BuildObject\Store.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Src\Object\Map\Building\BuildObject\Car.h" />
+    <ClInclude Include="Src\Object\Map\Building\BuildObject\Home.h" />
+    <ClInclude Include="Src\Object\Map\Building\BuildingManager.h" />
     <ClInclude Include="Src\Object\Player\PlayerAction.h" />
     <ClInclude Include="Src\Constans\GameRule.h" />
     <ClInclude Include="Src\Manager\GameSystem\Navigation\NavigationSystem.h" />
@@ -216,6 +223,7 @@
     <ClInclude Include="Src\Object\Map\Tile\Tile.h" />
     <ClInclude Include="Src\Object\Map\Tile\TileState.h" />
     <ClInclude Include="Src\Manager\GameSystem\TileManager.h" />
+    <ClInclude Include="Src\Object\Map\Building\BuildObject\Store.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Src\Shader\Common\Pixel\PixelShader2DHeader.hlsli" />

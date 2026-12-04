@@ -39,6 +39,8 @@ public:
 	const int GetPrevRequestChangeIdxX(void)const { return prevRequestChangeIdxX_; }
 	const int GetPrevRequestChangeIdxY(void)const { return prevRequestChangeIdxY_; }
 
+	void UpdatePrevRequestChangeIdx(const int _x, const int _y) { prevRequestChangeIdxX_ = _x; prevRequestChangeIdxY_ = _y; }
+
 private:
 	//隣接タイルの方向を取得
 	Vector2 GetDirectionTargetToNeighbor(const int _targetX, const int _targetY, const int _neighborX, const int _neighborY)const;

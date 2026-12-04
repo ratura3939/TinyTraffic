@@ -39,11 +39,6 @@ bool NavigationSystem::RequestChangeTile(const int _x, const int _y)
 	if (isRequestAllowed_X && isRequestAllowed_Y) {
 		isSuccess = true;
 	}
-	else {
-		//前回リクエスト位置を更新
-		prevRequestChangeIdxX_ = _x;
-		prevRequestChangeIdxY_ = _y;
-	}
 
 	return isSuccess;
 }
