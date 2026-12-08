@@ -5,7 +5,7 @@ class Store :
     public ActorBase
 {
 public:
-    Store(void);
+    Store(const int& _storeId);
     ~Store(void);
 
     void Draw(void)override;
@@ -15,5 +15,7 @@ private:
     void DoLoad(void)override;
     void DoInit(void)override;
     void DoUpdate(void)override;
+
+	int storeId_;    //店舗ID
 };
 

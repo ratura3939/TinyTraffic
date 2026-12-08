@@ -1,5 +1,9 @@
 ﻿#pragma once
+#include<memory>
 #include "../Common/ActorBase.h"
+
+class BuildingManager;
+
 class Map :
     public ActorBase
 {
@@ -29,5 +33,7 @@ private:
 
 	int mapImage_;  //マップ画像
 	float scale_;   //マップの拡大率
+
+	std::unique_ptr<BuildingManager> buildimngManager_;	//建物管理クラス
 };
 

@@ -1,7 +1,8 @@
 #include "../../../../pch.h"
 #include "Home.h"
 
-Home::Home(void)
+Home::Home(const int& _homeId)
+	:homeId_(_homeId)
 {
 }
 

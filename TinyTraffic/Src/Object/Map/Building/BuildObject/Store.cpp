@@ -1,7 +1,8 @@
 #include "../../../../pch.h"
 #include "Store.h"
 
-Store::Store(void)
+Store::Store(const int& _storeId)
+	:storeId_(_storeId)
 {
 }
 
