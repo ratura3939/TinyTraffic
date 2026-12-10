@@ -21,7 +21,13 @@ public:
 	void Release(void) override;
 
 	//進行度から拡大率を設定する
-	void SetScaleFromProgress(const float _progress);	
+	void SetScaleFromProgress(const float _progress);
+
+	//店の生成
+	void RequestAddStore(void);
+
+	//家の生成
+	void RequestAddHome(void);
 
 private:
     void DoLoad(void) override;

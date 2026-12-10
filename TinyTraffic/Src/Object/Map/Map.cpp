@@ -5,6 +5,7 @@
 #include"../../Manager/Generic/Camera.h"
 #include"../../Manager/GameSystem/TileManager.h"
 #include"../../Constans/GameRule.h"
+#include"Building/BuildingManager.h"
 #include "Map.h"
 
 namespace {
@@ -13,6 +14,7 @@ namespace {
 
 Map::Map(const int _mapImage)
     :mapImage_(_mapImage)
+	,buildimngManager_(std::make_unique<BuildingManager>())
 {
 }
 
@@ -43,6 +45,28 @@ void Map::SetScaleFromProgress(const float _progress)
 
 	//進行度に応じて拡大率を設定
 	scale_ = MAP_SCALE_GAME_START + totalScalingAmount * _progress;
+}
+
+void Map::RequestAddStore(void)
+{
+	//インスタンスの生成
+	buildimngManager_->RequestAddStore();
+
+	//店として扱うタイルの選定(本体)
+
+	//IDをタイルに渡す
+	int storeId = buildimngManager_->GetStoreCount();
+
+	//付随する２＊２分のタイルの設定(道路の設置不可に)
+}
+
+void Map::RequestAddHome(void)
+{
+	//インスタンスの生成
+	buildimngManager_->RequestAddHome();
+
+	//IDをタイルに渡す
+	int homeId = buildimngManager_->GetHomeCount();
 }
 
 void Map::DoLoad(void)
