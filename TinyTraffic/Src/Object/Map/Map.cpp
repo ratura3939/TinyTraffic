@@ -53,6 +53,8 @@ void Map::RequestAddStore(void)
 	buildimngManager_->RequestAddStore();
 
 	//店として扱うタイルの選定(本体)
+	//2*2のサイズが設置できるスペースを探す
+
 
 	//IDをタイルに渡す
 	int storeId = buildimngManager_->GetStoreCount();
